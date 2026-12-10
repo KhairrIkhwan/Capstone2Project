@@ -1,0 +1,20 @@
+doc_code,version,title,effective_date,status,file
+SOP-IMP-01,3,Customs query on HS classification,01/03/2026,Current,SOP-IMP-01_v3_HS_query.pdf
+SOP-IMP-02,3,Customs query on declared value,01/03/2026,Current,SOP-IMP-02_v3_valuation_query.pdf
+SOP-IMP-03,3,Customs physical examination,01/03/2026,Current,SOP-IMP-03_v3_physical_exam.pdf
+SOP-IMP-04,3,Import permits and agency approvals,01/03/2026,Current,SOP-IMP-04_v3_import_permit.pdf
+SOP-IMP-04,2,Import permits and agency approvals,01/06/2024,Superseded,SOP-IMP-04_v2_import_permit.pdf
+SOP-IMP-05,3,Duty and tax payment pending,01/03/2026,Current,SOP-IMP-05_v3_duty_payment.pdf
+SOP-IMP-06,3,Delivery order not released,01/03/2026,Current,SOP-IMP-06_v3_delivery_order.pdf
+SOP-IMP-07,3,Document mismatch and amendments,01/03/2026,Current,SOP-IMP-07_v3_document_mismatch.pdf
+SOP-IMP-07,2,Document mismatch and amendments,15/02/2024,Superseded,SOP-IMP-07_v2_document_mismatch.pdf
+SOP-IMP-08,3,Vessel delay and port congestion,01/03/2026,Current,SOP-IMP-08_v3_vessel_delay_congestion.pdf
+SOP-IMP-09,3,Consignee not ready and haulier shortage,01/03/2026,Current,SOP-IMP-09_v3_consignee_haulier.pdf
+SOP-EXP-01,3,Missed vessel cut-off: late documents and VGM,01/03/2026,Current,SOP-EXP-01_v3_missed_cutoff.pdf
+SOP-EXP-02,3,K2 export declaration query and export permits,01/03/2026,Current,SOP-EXP-02_v3_k2_query_permit.pdf
+SOP-EXP-03,3,Rolled cargo and empty container shortage,01/03/2026,Current,SOP-EXP-03_v3_rolled_empty.pdf
+TAR-01,3,Carrier demurrage and detention terms 2026,01/01/2026,Current,TAR-01_v3_DD_tariff_2026.pdf
+TAR-01,2,Carrier demurrage and detention terms 2025,01/01/2025,Superseded,TAR-01_v2_DD_tariff_2025.pdf
+POL-01,2,"D&D responsibility, waivers and disputes",01/03/2026,Current,POL-01_v2_DD_responsibility.pdf
+POL-02,4,Customer communication and data protection,01/04/2026,Current,POL-02_v4_customer_communication.pdf
+GDE-01,1,Customs and permit document checklist,01/01/2026,Current,GDE-01_v1_customs_permit_checklist.pdf

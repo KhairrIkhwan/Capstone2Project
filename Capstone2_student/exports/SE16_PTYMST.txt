@@ -1,0 +1,48 @@
+Data Browser: Table PTYMST
+Number of hits: 44
+
+PARTYID	NAME	PTYPE	COUNTRY	ADDR	REGNO	NRIC	CONTACT	PHONE	EMAIL
+P1001	Lim Siew Lan Enterprise	LOCAL	MY	Lot 33, Persiaran Selat 9, 14000 Bukit Mertajam, Malaysia		820724-00-9414	Lim Siew Lan	+60 12-555 7531	lim.teguhjaya@teguhjaya.example
+P1002	Delta Rimba Sdn Bhd	LOCAL	MY	Lot 37, Jalan Teknologi 6, 43000 Kajang, Malaysia	200901776116		Farah Najwa binti Kamal	+60 12-555 8209	farah.deltarimba@deltarimba.example
+P1003	Everbright Precision Sdn Bhd	LOCAL	MY	Lot 60, Jalan Sungai Puloh 4, 81100 Johor Bahru, Malaysia	200701518144		Koh Jun Hao	+60 12-555 6998	koh.everbrightprec@everbrightprec.example
+P1004	Pelita Nusa Sdn Bhd	LOCAL	MY	Lot 51, Jalan Meru Jaya 2, 30010 Ipoh, Malaysia	201801691396		Deepa a/p Rajoo	+60 12-555 5908	deepa.pelitanusa@pelitanusa.example
+P1005	Pantai Barat Seafood Sdn Bhd	LOCAL	MY	Lot 7, Jalan Kapar 12, 40150 Shah Alam, Malaysia	201801592873		Lee Chong Kiat	+60 12-555 2457	lee.pantaibaratsea@pantaibaratsea.example
+P1006	Merbau Timber Works Sdn Bhd	LOCAL	MY	Lot 87, Jalan Teknologi 6, 30010 Ipoh, Malaysia	202201363199		Aminah binti Jaafar	+60 12-555 6736	aminah.merbautimberwo@merbautimberwo.example
+P1007	Suria Mesra Sdn Bhd	LOCAL	MY	Lot 56, Jalan Kasawari 7, 14000 Bukit Mertajam, Malaysia	201401972249		Rajendran a/l Krishnan	+60 12-555 3750	rajendran.suriamesra@suriamesra.example
+P1008	Sinar Harapan Sdn Bhd	LOCAL	MY	Lot 47, Jalan Kasawari 7, 30010 Ipoh, Malaysia	201301826293		Lakshmi a/p Chandran	+60 12-555 5977	lakshmi.sinarharapan@sinarharapan.example
+P1009	Mohd Hafiz Enterprise	LOCAL	MY	Lot 41, Jalan Teknologi 6, 43000 Kajang, Malaysia		660823-00-9440	Mohd Hafiz bin Ismail	+60 12-555 3657	mohd.lautanemas@lautanemas.example
+P1010	Kencana Prima Sdn Bhd	LOCAL	MY	Lot 9, Jalan Meru Jaya 2, 30010 Ipoh, Malaysia	202001488108		Deepa a/p Rajoo	+60 12-555 1983	deepa.kencanaprima@kencanaprima.example
+P1011	Tropika Gloves Sdn Bhd	LOCAL	MY	Lot 2, Jalan Kapar 12, 30010 Ipoh, Malaysia	200501573149		Nor Azlina binti Daud	+60 12-555 6948	nor.tropikagloves@tropikagloves.example
+P1012	Zenith Polymer Sdn Bhd	LOCAL	MY	Lot 16, Jalan Perusahaan 3, 47100 Puchong, Malaysia	202201381580		Tan Wei Ming	+60 12-555 7845	tan.zenithpolymer@zenithpolymer.example
+P1013	Orient Pinnacle Sdn Bhd	LOCAL	MY	Lot 89, Lorong Pelabuhan 5, 30010 Ipoh, Malaysia	202201333756		Teo Hui Min	+60 12-555 5849	teo.orientpinnacle@orientpinnacle.example
+P1014	Mutiara Logam Sdn Bhd	LOCAL	MY	Lot 54, Lorong Pelabuhan 5, 42000 Port Klang, Malaysia	200901921494		Goh Li Ying	+60 12-555 9019	goh.mutiaralogam@mutiaralogam.example
+P1015	Harmoni Tekstil Sdn Bhd	LOCAL	MY	Lot 20, Jalan Kasawari 7, 14000 Bukit Mertajam, Malaysia	201701114818		Suresh a/l Pillai	+60 12-555 2086	suresh.harmonitekstil@harmonitekstil.example
+P1016	Cahaya Bestari Sdn Bhd	LOCAL	MY	Lot 83, Persiaran Selat 9, 81100 Johor Bahru, Malaysia	200501126824		Siti Norhaliza binti Yusof	+60 12-555 6227	siti.cahayabestari@cahayabestari.example
+P1017	Teo Hui Min Enterprise	LOCAL	MY	Lot 64, Jalan Teknologi 6, 42000 Port Klang, Malaysia		961026-00-3797	Teo Hui Min	+60 12-555 2579	teo.cermindunia@cermindunia.example
+P1018	Seri Kenanga Foods Sdn Bhd	LOCAL	MY	Lot 59, Jalan Kasawari 7, 81100 Johor Bahru, Malaysia	200701673942		Deepa a/p Rajoo	+60 12-555 5080	deepa.serikenangafoo@serikenangafoo.example
+P1019	Golden Anchor Sdn Bhd	LOCAL	MY	Lot 83, Jalan Perusahaan 3, 41050 Klang, Malaysia	201901891370		Zaharah binti Omar	+60 12-555 7563	zaharah.goldenanchor@goldenanchor.example
+P1020	Ikhlas Auto Parts Sdn Bhd	LOCAL	MY	Lot 67, Lorong Pelabuhan 5, 47100 Puchong, Malaysia	201001793342		Khairul Anuar bin Salleh	+60 12-555 9642	khairul.ikhlasautopart@ikhlasautopart.example
+P1021	Lestari Electronics Sdn Bhd	LOCAL	MY	Lot 11, Jalan Sungai Puloh 4, 14000 Bukit Mertajam, Malaysia	201401296292		Deepa a/p Rajoo	+60 12-555 4522	deepa.lestarielectro@lestarielectro.example
+P1022	Rimba Raya Furniture Sdn Bhd	LOCAL	MY	Lot 37, Jalan Teknologi 6, 14000 Bukit Mertajam, Malaysia	201001441614		Anita a/p Subramaniam	+60 12-555 6317	anita.rimbarayafurni@rimbarayafurni.example
+P1023	Vantage Peak Sdn Bhd	LOCAL	MY	Lot 28, Jalan Kasawari 7, 42000 Port Klang, Malaysia	200501197642		Ong Boon Seng	+60 12-555 9997	ong.vantagepeak@vantagepeak.example
+P1024	Bukit Mawar Sdn Bhd	LOCAL	MY	Lot 4, Persiaran Selat 9, 40150 Shah Alam, Malaysia	201001468785		Suresh a/l Pillai	+60 12-555 6759	suresh.bukitmawar@bukitmawar.example
+P1025	Hanlong Precision Co., Ltd	OVERSEAS	CN	No. 57 Industrial Road, Shanghai			Wang Lijun	+55 669 555 4513	wang@hanlongprecisi.example
+P1026	Sunrise Fasteners Co., Ltd	OVERSEAS	CN	No. 151 Industrial Road, Ningbo			Budi Santoso	+54 786 555 3172	budi@sunrisefastene.example
+P1027	Pearl Delta Lighting Co., Ltd	OVERSEAS	CN	No. 136 Industrial Road, Shenzhen			Liu Yanping	+32 546 555 3806	liu@pearldeltaligh.example
+P1028	Kaiyuan Textile Co., Ltd	OVERSEAS	CN	No. 31 Industrial Road, Shanghai			Liu Yanping	+65 839 555 4039	liu@kaiyuantextile.example
+P1029	Brandt Maschinenteile GmbH	OVERSEAS	DE	No. 55 Industrial Road, Hamburg			Takeshi Mori	+84 421 555 5534	takeshi@brandtmaschine.example
+P1030	Vogel Chemie GmbH	OVERSEAS	DE	No. 33 Industrial Road, Hamburg			Budi Santoso	+57 422 555 3644	budi@vogelchemiegmb.example
+P1031	Mehta Polymers Pvt Ltd	OVERSEAS	IN	No. 132 Industrial Road, Chennai			Hans Brandt	+28 114 555 7744	hans@mehtapolymersp.example
+P1032	Coromandel Spice Exports Pvt Ltd	OVERSEAS	IN	No. 213 Industrial Road, Chennai			Hans Brandt	+21 158 555 2580	hans@coromandelspic.example
+P1033	Saigon Garment Co., Ltd	OVERSEAS	VN	No. 12 Industrial Road, Ho Chi Minh			Wang Lijun	+59 225 555 2537	wang@saigongarmentc.example
+P1034	Siam Packaging Co., Ltd	OVERSEAS	TH	No. 288 Industrial Road, Laem Chabang			Takeshi Mori	+64 422 555 8471	takeshi@siampackagingc.example
+P1035	Nusantara Resin PT	OVERSEAS	ID	No. 20 Industrial Road, Jakarta			Budi Santoso	+71 423 555 4532	budi@nusantararesin.example
+P1036	Mori Seiko Parts Co., Ltd	OVERSEAS	JP	No. 237 Industrial Road, Yokohama			Budi Santoso	+74 792 555 2956	budi@moriseikoparts.example
+P1037	Lindqvist Components AB	OVERSEAS	SE	No. 192 Industrial Road, Gothenburg			Takeshi Mori	+84 797 555 5121	takeshi@lindqvistcompo.example
+P1038	Starlane Trading Pte Ltd	OVERSEAS	SG	No. 150 Industrial Road, Singapore			Arjun Mehta	+65 159 555 8155	arjun@starlanetradin.example
+P1039	Rhine Valley Trading GmbH	OVERSEAS	DE	No. 145 Industrial Road, Rotterdam			Zhang Weiguo	+62 396 555 3004	zhang@rhinevalleytra.example
+P1040	Harbourline Imports Pty Ltd	OVERSEAS	AU	No. 214 Industrial Road, Sydney			Hans Brandt	+60 699 555 1332	hans@harbourlineimp.example
+P1041	Gulfstream Distribution LLC	OVERSEAS	AE	No. 176 Industrial Road, Jebel Ali			Somchai Prasert	+45 674 555 1919	somchai@gulfstreamdist.example
+P1042	Pacific Crest Supply Inc	OVERSEAS	US	No. 58 Industrial Road, Los Angeles			Emma Lindqvist	+40 733 555 3010	emma@pacificcrestsu.example
+P1043	Yamato Kenzai Co., Ltd	OVERSEAS	JP	No. 20 Industrial Road, Yokohama			Liu Yanping	+36 635 555 6800	liu@yamatokenzaico.example
+P1044	Huadong Materials Co., Ltd	OVERSEAS	CN	No. 155 Industrial Road, Shanghai			Budi Santoso	+23 534 555 3069	budi@huadongmateria.example

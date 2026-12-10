@@ -1,0 +1,11 @@
+carrier_code,carrier,import_combined_free_days,export_empty_detention_free_days,tier_days,rate_20ft_RM_per_day,rate_40ft_RM_per_day,valid_from
+MRDN,Meridian Line,7,5,7,85,150,2026-01-01
+MRDN,Meridian Line,7,5,thereafter,135,240,2026-01-01
+ORCH,Orchid Container Line,10,5,5,75,140,2026-01-01
+ORCH,Orchid Container Line,10,5,thereafter,125,225,2026-01-01
+PLCN,Pelican Shipping,5,4,5,90,160,2026-01-01
+PLCN,Pelican Shipping,5,4,thereafter,150,260,2026-01-01
+TJMR,Tanjung Marine,7,5,7,80,145,2026-01-01
+TJMR,Tanjung Marine,7,5,thereafter,130,230,2026-01-01
+
+"Port storage for rolled export boxes (after 4 free days): 20ft RM30/day, 40ft RM60/day"

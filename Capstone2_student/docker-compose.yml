@@ -1,0 +1,50 @@
+# Legacy freight job system: SQL Server (hidden) + old-style display screens.
+# The database port is intentionally NOT published: students get no direct database access.
+name: freight-forwarder
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    platform: linux/amd64
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Developer"
+      MSSQL_SA_PASSWORD: "LegacyFwd#2026"
+    volumes:
+      - sqldata:/var/opt/mssql
+    restart: unless-stopped
+
+  jobsys:
+    image: freight-forwarder-student:1.0
+    platform: linux/amd64
+    pull_policy: never
+    depends_on:
+      - sqlserver
+    environment:
+      DB_HOST: sqlserver
+      DB_USER: sa
+      DB_PASSWORD: "LegacyFwd#2026"
+      DB_NAME: LEGACYFWD
+      EXPORT_DIR: /exports
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./exports:/exports
+    restart: unless-stopped
+
+  testtools:
+    image: freight-forwarder-student:1.0
+    platform: linux/amd64
+    pull_policy: never
+    command: ["python", "testtools.pyc"]
+    environment:
+      COMPANY_DIR: /company
+    ports:
+      - "127.0.0.1:8082:8080"
+      - "127.0.0.1:1026:1025"
+    volumes:
+      - ./company_files:/company:ro
+    restart: unless-stopped
+
+volumes:
+  sqldata:
